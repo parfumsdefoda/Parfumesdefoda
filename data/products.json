@@ -331,25 +331,25 @@
       {
         "label": "10 مل",
         "price": 120,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "30 مل",
         "price": 350,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "50 مل",
         "price": 500,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "100 مل",
         "price": 700,
-        "inStock": true
+        "inStock": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "notes": {
       "top": [],
       "middle": [],
@@ -388,25 +388,25 @@
       {
         "label": "10 مل",
         "price": 150,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "30 مل",
         "price": 400,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "50 مل",
         "price": 600,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "100 مل",
         "price": 850,
-        "inStock": true
+        "inStock": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "notes": {
       "top": [],
       "middle": [],
@@ -796,25 +796,25 @@
       {
         "label": "10 مل",
         "price": 150,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "30 مل",
         "price": 400,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "50 مل",
         "price": 600,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "100 مل",
         "price": 850,
-        "inStock": true
+        "inStock": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "notes": {
       "top": [],
       "middle": [],
@@ -1483,7 +1483,8 @@
     "seo": {
       "title": "جايدنس | Parfums De Foda",
       "description": ""
-    }
+    },
+    "hidden": true
   },
   {
     "id": "PF260",
@@ -4152,11 +4153,11 @@
       {
         "label": "100 مل",
         "price": 700,
-        "inStock": true,
+        "inStock": false,
         "ml": 100
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "notes": {
       "top": [],
       "middle": [],
