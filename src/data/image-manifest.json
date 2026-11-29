@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T22:02:10.032Z",
+  "generatedAt": "2026-11-29T13:49:44.409Z",
   "normalisation": {
     "subjectShare": 0.72,
     "opticalShift": 0.02
@@ -2254,11 +2254,11 @@
     },
     "pf920": {
       "source": "/products/PF920.webp",
-      "sourceHash": "73e994fcbf5839386f9b08ee7a6634b6cfd2066a6a912a9d5dfcf46dc3508153",
+      "sourceHash": "35de89cfd37616c63398b05500d71f23b0ace92bc0b556ffb85da34e56c626fb",
       "background": "transparent",
       "mode": "cutout",
       "blend": "normal",
-      "canvas": 779,
+      "canvas": 1179,
       "files": [
         {
           "w": 400,
