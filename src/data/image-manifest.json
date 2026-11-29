@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T13:49:44.409Z",
+  "generatedAt": "2026-11-29T14:17:13.516Z",
   "normalisation": {
     "subjectShare": 0.72,
     "opticalShift": 0.02
@@ -2254,30 +2254,29 @@
     },
     "pf920": {
       "source": "/products/PF920.webp",
-      "sourceHash": "35de89cfd37616c63398b05500d71f23b0ace92bc0b556ffb85da34e56c626fb",
-      "background": "transparent",
-      "mode": "cutout",
+      "sourceHash": "9f02262268743ef19533cb0944e265965c75495e759654a7edc722416692cca9",
+      "background": "coloured",
+      "mode": "framed",
       "blend": "normal",
-      "canvas": 1179,
+      "canvas": null,
       "files": [
         {
           "w": 400,
-          "avif": "/products/derived/pf920/card-400.avif",
-          "webp": "/products/derived/pf920/card-400.webp"
+          "avif": "/products/derived/pf920/framed-400.avif",
+          "h": 400,
+          "webp": "/products/derived/pf920/framed-400.webp"
         },
         {
           "w": 800,
-          "avif": "/products/derived/pf920/card-800.avif",
-          "webp": "/products/derived/pf920/card-800.webp"
+          "avif": "/products/derived/pf920/framed-800.avif",
+          "h": 800,
+          "webp": "/products/derived/pf920/framed-800.webp"
         },
         {
           "w": 1200,
-          "avif": "/products/derived/pf920/pdp-1200.avif",
-          "webp": "/products/derived/pf920/pdp-1200.webp"
-        },
-        {
-          "w": 2000,
-          "webp": "/products/derived/pf920/pdp-2000.webp"
+          "avif": "/products/derived/pf920/framed-1200.avif",
+          "h": 1200,
+          "webp": "/products/derived/pf920/framed-1200.webp"
         }
       ]
     },
