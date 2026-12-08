@@ -4914,25 +4914,25 @@
     "sizes": [
       {
         "label": "100 مل",
-        "price": 850,
+        "price": 700,
         "inStock": true,
         "ml": 100
       },
       {
         "label": "50 مل",
-        "price": 600,
+        "price": 500,
         "inStock": true,
         "ml": 50
       },
       {
         "label": "30 مل",
-        "price": 400,
+        "price": 350,
         "inStock": true,
         "ml": 30
       },
       {
         "label": "10 مل",
-        "price": 150,
+        "price": 120,
         "inStock": true,
         "ml": 10
       }
