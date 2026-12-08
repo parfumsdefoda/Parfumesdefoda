@@ -4825,5 +4825,127 @@
       "title": "أمواج انترلود | Parfums De Foda",
       "description": ""
     }
+  },
+  {
+    "id": "PF950",
+    "sku": "PF950",
+    "slug": "pf950",
+    "name": "باشا كارتير",
+    "brand": "Parfums De Foda",
+    "description": "عطر فوجير شرقي رجالي من كارتير، نسخة البارفوم، يجمع خشب الصندل والباتشولي مع بلسم التنوب واللبان واللبدانوم وحبوب التونكا، وتنتهي قاعدته بلمسة عنبرية دافئة.",
+    "image": "/products/PF950.webp",
+    "gallery": [
+      "/products/PF950.webp"
+    ],
+    "gender": "رجالي",
+    "type": "شرقي",
+    "house": "ديزاينر",
+    "oily": false,
+    "fodaOriginal": false,
+    "season": "خريفي",
+    "performance": "أداء قوي",
+    "featured": false,
+    "badge": "",
+    "rating": 0,
+    "reviews": 0,
+    "status": "active",
+    "sortOrder": 85,
+    "sizes": [
+      {
+        "label": "100 مل",
+        "price": 700,
+        "inStock": true,
+        "ml": 100
+      },
+      {
+        "label": "50 مل",
+        "price": 500,
+        "inStock": true,
+        "ml": 50
+      },
+      {
+        "label": "30 مل",
+        "price": 350,
+        "inStock": true,
+        "ml": 30
+      },
+      {
+        "label": "10 مل",
+        "price": 120,
+        "inStock": true,
+        "ml": 10
+      }
+    ],
+    "inStock": true,
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
+    },
+    "seo": {
+      "title": "باشا كارتير | Parfums De Foda",
+      "description": ""
+    }
+  },
+  {
+    "id": "PF951",
+    "sku": "PF951",
+    "slug": "pf951",
+    "name": "مضاوي جولد",
+    "brand": "Parfums De Foda",
+    "description": "عطر شرقي فاكهي للجنسين من العربية للعود، إصدار جولد، يفتتح بالحبهان والفواكه الحمراء، يتوسطه زهر الأناناس والياسمين وحبوب التونكا، وتنتهي قاعدته بالفانيليا والباتشولي.",
+    "image": "/products/PF951.webp",
+    "gallery": [
+      "/products/PF951.webp"
+    ],
+    "gender": "للجنسين",
+    "type": "شرقي",
+    "house": "نيش",
+    "oily": false,
+    "fodaOriginal": false,
+    "season": "شتوي",
+    "performance": "أداء صاروخي",
+    "featured": false,
+    "badge": "",
+    "rating": 0,
+    "reviews": 0,
+    "status": "active",
+    "sortOrder": 86,
+    "sizes": [
+      {
+        "label": "100 مل",
+        "price": 850,
+        "inStock": true,
+        "ml": 100
+      },
+      {
+        "label": "50 مل",
+        "price": 600,
+        "inStock": true,
+        "ml": 50
+      },
+      {
+        "label": "30 مل",
+        "price": 400,
+        "inStock": true,
+        "ml": 30
+      },
+      {
+        "label": "10 مل",
+        "price": 150,
+        "inStock": true,
+        "ml": 10
+      }
+    ],
+    "inStock": true,
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
+    },
+    "seo": {
+      "title": "مضاوي جولد | Parfums De Foda",
+      "description": ""
+    }
   }
 ]

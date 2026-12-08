@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:17:13.516Z",
+  "generatedAt": "2026-12-08T19:37:47.711Z",
   "normalisation": {
     "subjectShare": 0.72,
     "opticalShift": 0.02
@@ -2306,6 +2306,64 @@
         {
           "w": 2000,
           "webp": "/products/derived/pf940/pdp-2000.webp"
+        }
+      ]
+    },
+    "pf950": {
+      "source": "/products/PF950.webp",
+      "sourceHash": "0f1a8fa3e80243686f8de38d8c7fba231c0885e2c94fbcfa53ec263750e5f229",
+      "background": "transparent",
+      "mode": "cutout",
+      "blend": "normal",
+      "canvas": 1301,
+      "files": [
+        {
+          "w": 400,
+          "avif": "/products/derived/pf950/card-400.avif",
+          "webp": "/products/derived/pf950/card-400.webp"
+        },
+        {
+          "w": 800,
+          "avif": "/products/derived/pf950/card-800.avif",
+          "webp": "/products/derived/pf950/card-800.webp"
+        },
+        {
+          "w": 1200,
+          "avif": "/products/derived/pf950/pdp-1200.avif",
+          "webp": "/products/derived/pf950/pdp-1200.webp"
+        },
+        {
+          "w": 2000,
+          "webp": "/products/derived/pf950/pdp-2000.webp"
+        }
+      ]
+    },
+    "pf951": {
+      "source": "/products/PF951.webp",
+      "sourceHash": "71458c86aebbdfe60cb81d3fc79a9e61380fdfca6e32119d9e829294759ed581",
+      "background": "transparent",
+      "mode": "cutout",
+      "blend": "normal",
+      "canvas": 1296,
+      "files": [
+        {
+          "w": 400,
+          "avif": "/products/derived/pf951/card-400.avif",
+          "webp": "/products/derived/pf951/card-400.webp"
+        },
+        {
+          "w": 800,
+          "avif": "/products/derived/pf951/card-800.avif",
+          "webp": "/products/derived/pf951/card-800.webp"
+        },
+        {
+          "w": 1200,
+          "avif": "/products/derived/pf951/pdp-1200.avif",
+          "webp": "/products/derived/pf951/pdp-1200.webp"
+        },
+        {
+          "w": 2000,
+          "webp": "/products/derived/pf951/pdp-2000.webp"
         }
       ]
     }
