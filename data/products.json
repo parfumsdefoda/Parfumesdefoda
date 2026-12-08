@@ -3503,7 +3503,7 @@
     "season": "شتوي",
     "performance": "أداء قوي",
     "featured": false,
-    "badge": "غير متوفر حالياً",
+    "badge": "",
     "rating": 0,
     "reviews": 0,
     "status": "active",
@@ -3512,25 +3512,25 @@
       {
         "label": "10 مل",
         "price": 120,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "30 مل",
         "price": 350,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "50 مل",
         "price": 500,
-        "inStock": true
+        "inStock": false
       },
       {
         "label": "100 مل",
         "price": 700,
-        "inStock": true
+        "inStock": false
       }
     ],
-    "inStock": true,
+    "inStock": false,
     "notes": {
       "top": [],
       "middle": [],
