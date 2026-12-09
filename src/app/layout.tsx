@@ -351,6 +351,16 @@ export default async function RootLayout({
                 : undefined,
               menuNote: footerNote,
             }}
+            ticker={{
+              // The bottle the customer sees in the photo is the original
+              // perfume's; what arrives is the Parfums de Foda bottle. It rides
+              // above the header on every route so it is read before checkout.
+              text: t(
+                localeMessages,
+                "ticker.bottleNotice",
+                "الصور للعطر الأصلي — واللي بيوصلك في زجاجة بارفومز دي فودا",
+              ),
+            }}
             footer={{
               storeName: settings.store.name,
               description: settings.footer.description,

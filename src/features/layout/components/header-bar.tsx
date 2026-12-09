@@ -345,7 +345,9 @@ export function HeaderBar({
       data-scrolled="false"
       data-hidden="false"
       className={cn(
-        "site-header sticky top-0 z-40 h-[76px] border-b border-[var(--boutique-line)] bg-[var(--boutique-white)] lg:h-[64px]",
+        // Position and stacking live in `.site-header`: the header is sticky
+        // through `.site-chrome`, which pins it under the announcement ticker.
+        "site-header h-[76px] border-b border-[var(--boutique-line)] bg-[var(--boutique-white)] lg:h-[64px]",
         "transition-[translate] duration-[var(--duration-base)] ease-[var(--ease-apple)]",
         "data-[hidden=true]:-translate-y-full",
         "motion-reduce:transition-none motion-reduce:data-[hidden=true]:translate-y-0",

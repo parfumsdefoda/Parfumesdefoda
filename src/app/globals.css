@@ -146,6 +146,15 @@
   /* The sticky header is always 76px; anchors land below it. */
   --header-height: 76px;
 
+  /* The announcement ticker above the header: its height, the gap around the
+     diamond separator, the optical lift that centres Cairo inside the bar,
+     and one loop of the marquee. The desktop step is declared in the ticker
+     block further down. */
+  --ticker-height: 36px;
+  --ticker-gap: 22px;
+  --ticker-nudge: 4px;
+  --ticker-duration: 12s;
+
   /* ── Legacy names kept because existing components read them ─ */
   --color-primary: var(--brand-white);
   --color-secondary: var(--brand-green);
@@ -406,6 +415,10 @@
    The single-row header is always white; the search panel reads the field
    tokens from here. No tone switching, no dark capsule. */
 .site-header {
+  /* The header sits inside `.site-chrome`, under the ticker: when it
+     smart-hides it slides up behind the bar instead of over it. */
+  position: relative;
+  z-index: 1;
   --header-fg: var(--boutique-ink);
   --header-fg-muted: color-mix(in srgb, var(--boutique-ink) 68%, var(--boutique-white));
   --header-field: var(--cream);
@@ -413,9 +426,115 @@
   --header-field-border: var(--boutique-line);
 }
 
-/* Anchors land below the sticky header instead of behind it. */
+/* ── Announcement ticker ────────────────────────────────────────
+   The line above the header: the bottle in the photographs is the original
+   perfume's, and what arrives is a Parfums de Foda bottle. The ticker and the
+   header share one sticky block, so the header's smart-hide slides it behind
+   the bar and the two can never overlap, whatever the bar's height is. */
+.site-chrome {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.ticker {
+  position: relative;
+  z-index: 2;
+  height: var(--ticker-height);
+  overflow: hidden;
+  background: var(--boutique-ink);
+  color: var(--gold-300);
+  /* 14px is the token layer's floor for body text, and it is what the owner
+     approved in the mockups' 13.5px reading size. */
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --ticker-height: 40px;
+    --ticker-gap: 30px;
+  }
+}
+
+.ticker__track {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ticker-gap);
+  width: max-content;
+  /* Cairo's ink sits a little low in its line box; lifting the row by the
+     nudge token centres it optically inside the bar. */
+  height: calc(100% - var(--ticker-nudge));
+  animation: ticker-scroll var(--ticker-duration) linear infinite;
+  will-change: transform;
+}
+
+.ticker__item {
+  white-space: nowrap;
+}
+
+.ticker__sep {
+  color: var(--gold-500);
+  font-size: 8px;
+  line-height: 1;
+}
+
+/* The track carries eight copies of the line. Travelling exactly one copy is
+   one loop, and eight copies keep the track wider than the viewport it scrolls
+   through, so the bar is never half empty. It starts one copy to the right
+   (12.5% of itself) and ends at zero: the seam is invisible, the text moves
+   leftwards, and a fresh copy enters at the right edge — the RTL reading
+   start. Keep the 12.5% in step with COPIES in announcement-ticker.tsx. */
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(12.5%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.ticker:hover .ticker__track {
+  animation-play-state: paused;
+}
+
+/* Reduced motion: no travel at all. One centred line that wraps, no
+   diamonds, and the bar grows to fit instead of clipping the message. */
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    height: auto;
+    min-height: var(--ticker-height);
+  }
+
+  .ticker__track {
+    position: static;
+    width: auto;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0;
+    padding-block: 10px;
+    animation: none;
+    transform: none;
+  }
+
+  .ticker__track [aria-hidden="true"] {
+    display: none;
+  }
+
+  .ticker__item {
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* Anchors land below the sticky chrome instead of behind it. */
 html {
-  scroll-padding-top: calc(var(--header-height) + var(--space-4));
+  scroll-padding-top: calc(var(--header-height) + var(--ticker-height) + var(--space-4));
 }
 
 /* ── Hero (type only, no product imagery) ────────────────────────

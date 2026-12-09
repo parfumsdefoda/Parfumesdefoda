@@ -1,3 +1,5 @@
+export { AnnouncementTicker } from "./components/announcement-ticker";
+export type { AnnouncementTickerProps } from "./components/announcement-ticker";
 export { HeaderBar } from "./components/header-bar";
 export { Footer } from "./components/footer";
 export { SiteShell } from "./components/site-shell";
