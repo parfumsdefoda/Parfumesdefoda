@@ -4947,5 +4947,66 @@
       "title": "مضاوي جولد | Parfums De Foda",
       "description": ""
     }
+  },
+  {
+    "id": "PF952",
+    "sku": "PF952",
+    "slug": "pf952",
+    "name": "سكلبتشر عود",
+    "brand": "Parfums De Foda",
+    "description": "عطر شرقي خشبي رجالي من نيكوس، نسخة العود من عطر سكلبتشر الشهير، يفتتح بالبرغموت والليمون وزهر البرتقال، يتوسطه الياسمين والورد والجيرانيوم، وتنتهي قاعدته بالعود والعنبر وحبوب التونكا وخشب الأرز.",
+    "image": "/products/PF952.webp",
+    "gallery": [
+      "/products/PF952.webp"
+    ],
+    "gender": "رجالي",
+    "type": "شرقي",
+    "house": "نيش",
+    "oily": false,
+    "fodaOriginal": false,
+    "season": "شتوي",
+    "performance": "أداء قوي",
+    "featured": false,
+    "badge": "",
+    "rating": 0,
+    "reviews": 0,
+    "status": "active",
+    "sortOrder": 87,
+    "sizes": [
+      {
+        "label": "100 مل",
+        "price": 700,
+        "inStock": false,
+        "ml": 100
+      },
+      {
+        "label": "50 مل",
+        "price": 500,
+        "inStock": false,
+        "ml": 50
+      },
+      {
+        "label": "30 مل",
+        "price": 350,
+        "inStock": false,
+        "ml": 30
+      },
+      {
+        "label": "10 مل",
+        "price": 180,
+        "inStock": false,
+        "ml": 10
+      }
+    ],
+    "inStock": false,
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
+    },
+    "seo": {
+      "title": "سكلبتشر عود | Parfums De Foda",
+      "description": ""
+    }
   }
 ]

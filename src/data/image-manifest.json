@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T19:37:47.711Z",
+  "generatedAt": "2026-12-09T14:55:20.935Z",
   "normalisation": {
     "subjectShare": 0.72,
     "opticalShift": 0.02
@@ -2364,6 +2364,35 @@
         {
           "w": 2000,
           "webp": "/products/derived/pf951/pdp-2000.webp"
+        }
+      ]
+    },
+    "pf952": {
+      "source": "/products/PF952.webp",
+      "sourceHash": "7ad48c745c46bd9ff443b94d091bd9b7d7d26f5b29122282e395719627b1133d",
+      "background": "transparent",
+      "mode": "cutout",
+      "blend": "normal",
+      "canvas": 2675,
+      "files": [
+        {
+          "w": 400,
+          "avif": "/products/derived/pf952/card-400.avif",
+          "webp": "/products/derived/pf952/card-400.webp"
+        },
+        {
+          "w": 800,
+          "avif": "/products/derived/pf952/card-800.avif",
+          "webp": "/products/derived/pf952/card-800.webp"
+        },
+        {
+          "w": 1200,
+          "avif": "/products/derived/pf952/pdp-1200.avif",
+          "webp": "/products/derived/pf952/pdp-1200.webp"
+        },
+        {
+          "w": 2000,
+          "webp": "/products/derived/pf952/pdp-2000.webp"
         }
       ]
     }
