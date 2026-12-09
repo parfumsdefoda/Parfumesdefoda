@@ -388,25 +388,25 @@
       {
         "label": "10 مل",
         "price": 150,
-        "inStock": false
+        "inStock": true
       },
       {
         "label": "30 مل",
         "price": 400,
-        "inStock": false
+        "inStock": true
       },
       {
         "label": "50 مل",
         "price": 600,
-        "inStock": false
+        "inStock": true
       },
       {
         "label": "100 مل",
         "price": 850,
-        "inStock": false
+        "inStock": true
       }
     ],
-    "inStock": false,
+    "inStock": true,
     "notes": {
       "top": [],
       "middle": [],
