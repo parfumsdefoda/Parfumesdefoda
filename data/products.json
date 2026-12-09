@@ -4976,29 +4976,29 @@
       {
         "label": "100 مل",
         "price": 700,
-        "inStock": false,
+        "inStock": true,
         "ml": 100
       },
       {
         "label": "50 مل",
         "price": 500,
-        "inStock": false,
+        "inStock": true,
         "ml": 50
       },
       {
         "label": "30 مل",
         "price": 350,
-        "inStock": false,
+        "inStock": true,
         "ml": 30
       },
       {
         "label": "10 مل",
         "price": 180,
-        "inStock": false,
+        "inStock": true,
         "ml": 10
       }
     ],
-    "inStock": false,
+    "inStock": true,
     "notes": {
       "top": [],
       "middle": [],
