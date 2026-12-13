@@ -5008,5 +5008,48 @@
       "title": "سكلبتشر عود | Parfums De Foda",
       "description": ""
     }
+  },
+  {
+    "id": "PF953",
+    "sku": "PF953",
+    "slug": "pf953",
+    "name": "ألف ليلة وليلة",
+    "brand": "Parfums De Foda",
+    "description": "عطر شرقي زهري خشبي للجنسين من أجمل، بروح حكايات ألف ليلة وليلة، يفتتح بالعنبر والتوابل المدخنة، يتوسطه الورد والزعفران، وتنتهي قاعدته بالمسك مع لمسة خشبية دافئة.",
+    "image": "/products/PF953.webp",
+    "gallery": [
+      "/products/PF953.webp"
+    ],
+    "gender": "للجنسين",
+    "type": "شرقي",
+    "house": "نيش",
+    "oily": false,
+    "fodaOriginal": false,
+    "season": "شتوي",
+    "performance": "أداء قوي",
+    "featured": false,
+    "badge": "",
+    "rating": 0,
+    "reviews": 0,
+    "status": "active",
+    "sortOrder": 88,
+    "sizes": [
+      {
+        "label": "30 مل",
+        "price": 350,
+        "inStock": true,
+        "ml": 30
+      }
+    ],
+    "inStock": true,
+    "notes": {
+      "top": [],
+      "middle": [],
+      "base": []
+    },
+    "seo": {
+      "title": "ألف ليلة وليلة | Parfums De Foda",
+      "description": ""
+    }
   }
 ]
