@@ -273,7 +273,6 @@ export function HeaderSearch({
                   <span className="text-caption font-bold text-[var(--ink)]">
                     {item.name}
                   </span>
-                  <span className="text-caption text-[var(--ink-muted)]">{item.meta}</span>
                 </button>
               ))}
               {query.trim() !== "" && (

@@ -12,8 +12,7 @@ import { CardSpotlight } from "./card-spotlight";
 import { ProductGallery, type ProductGalleryLabels } from "./product-gallery";
 import { ProductPurchase, type ProductPurchaseLabels } from "./product-purchase";
 import { Breadcrumbs } from "@/features/layout";
-import { cardMetaParts, isPremiumProduct } from "@/lib/card-presentation";
-import { ProductMetaLine } from "./product-meta";
+import { isPremiumProduct } from "@/lib/card-presentation";
 import { imageSlug } from "@/lib/product-image";
 import { isComingSoon } from "@/lib/product-availability";
 import { categoryHref, CATEGORY_ROUTES } from "@/lib/site-nav";
@@ -90,7 +89,6 @@ export function ProductDetailPage({
 }: ProductDetailPageProps) {
   const comingSoon = isComingSoon(product);
   const premium = isPremiumProduct(product, features);
-  const metaParts = cardMetaParts(product, { premium });
   const notes = product.notes;
   const hasNotes = notes.top.length > 0 || notes.middle.length > 0 || notes.base.length > 0;
 
@@ -140,8 +138,6 @@ export function ProductDetailPage({
         </div>
 
         <div className="flex max-w-[520px] flex-col gap-5">
-          <ProductMetaLine parts={metaParts} premium={premium} />
-
           <h1 className="break-words text-title-1 font-bold text-[var(--color-text)]">{product.name}</h1>
 
           {comingSoon ? (
